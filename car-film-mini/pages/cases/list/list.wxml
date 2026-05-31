@@ -1,0 +1,27 @@
+<view class="page">
+  <view class="filter-wrap">
+    <view class="chip {{!currentBrand?'on':''}}" bindtap="onBrand" data-brand="">全部</view>
+    <view class="chip {{currentBrand==='宝马'?'on':''}}" bindtap="onBrand" data-brand="宝马">宝马</view>
+    <view class="chip {{currentBrand==='奔驰'?'on':''}}" bindtap="onBrand" data-brand="奔驰">奔驰</view>
+    <view class="chip {{currentBrand==='奥迪'?'on':''}}" bindtap="onBrand" data-brand="奥迪">奥迪</view>
+    <view class="chip {{currentBrand==='特斯拉'?'on':''}}" bindtap="onBrand" data-brand="特斯拉">特斯拉</view>
+    <view class="chip {{currentBrand==='保时捷'?'on':''}}" bindtap="onBrand" data-brand="保时捷">保时捷</view>
+    <view class="chip {{currentBrand==='丰田'?'on':''}}" bindtap="onBrand" data-brand="丰田">丰田</view>
+    <view class="chip {{currentBrand==='本田'?'on':''}}" bindtap="onBrand" data-brand="本田">本田</view>
+    <view class="chip {{currentBrand==='比亚迪'?'on':''}}" bindtap="onBrand" data-brand="比亚迪">比亚迪</view>
+    <view class="chip {{currentBrand==='大众'?'on':''}}" bindtap="onBrand" data-brand="大众">大众</view>
+    <view class="chip {{currentBrand==='凯迪拉克'?'on':''}}" bindtap="onBrand" data-brand="凯迪拉克">凯迪拉克</view>
+  </view>
+  <view class="list">
+    <view class="item" wx:for="{{cases}}" wx:key="id" bindtap="onTap" data-id="{{item.id}}">
+      <image class="img" src="{{item.coverImage}}" mode="aspectFill"/>
+      <view class="overlay">
+        <text class="title">{{item.title}}</text>
+        <text class="car">{{item.carBrand}} {{item.carModel}}</text>
+      </view>
+    </view>
+  </view>
+  <view class="load-more" wx:if="{{loading}}">加载中...</view>
+  <view class="empty-state" wx:elif="{{!cases.length}}"><text>暂无案例</text></view>
+  <view class="load-more" wx:elif="{{noMore}}">— 没有更多了 —</view>
+</view>

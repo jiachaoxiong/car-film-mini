@@ -1,0 +1,18 @@
+
+<view class="page">
+  <scroll-view class="tabs" scroll-x show-scrollbar="{{false}}">
+    <view class="tab {{currentTab===item.key?'on':''}}" wx:for="{{tabs}}" wx:key="key" bindtap="onTab" data-key="{{item.key}}">{{item.label}}</view>
+  </scroll-view>
+  <view class="list">
+    <view class="card" wx:for="{{orders}}" wx:key="id" bindtap="onTap" data-id="{{item.id}}">
+      <view class="hd"><text class="no">#{{item.orderNo}}</text><text class="badge s-{{item.status}}">{{statusMap[item.status]}}</text></view>
+      <text class="car" wx:if="{{item.carBrand}}">{{item.carBrand}} {{item.carModel}}</text>
+      <text class="contact">{{item.contactName}} {{item.contactPhone}}</text>
+      <view class="ft"><text class="price">¥{{item.totalAmount}}</text><text class="time">{{item.createdAt}}</text></view>
+      <view class="act" wx:if="{{item.status==='pending'}}" catchtap><button class="btn-cancel" bindtap="onCancel" data-id="{{item.id}}">取消</button></view>
+    </view>
+  </view>
+  <view class="load-more" wx:if="{{loading}}">加载中...</view>
+  <view class="empty-state" wx:elif="{{!orders.length && !loading}}"><text>暂无订单</text></view>
+  <view class="load-more" wx:elif="{{noMore}}">— 没有更多了 —</view>
+</view>

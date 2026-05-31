@@ -1,0 +1,10 @@
+
+<view class="store-card" bindtap="onTap">
+  <image class="img" src="{{item.coverImage}}" mode="aspectFill"/>
+  <view class="body">
+    <text class="name">{{item.name}}</text>
+    <view class="row"><text>📍</text><text class="v">{{item.address}}</text></view>
+    <view class="row" wx:if="{{item.phone}}"><text>📞</text><text class="v">{{item.phone}}</text></view>
+    <text class="dist" wx:if="{{item.distance}}">{{item.distance}}km</text>
+  </view>
+</view>

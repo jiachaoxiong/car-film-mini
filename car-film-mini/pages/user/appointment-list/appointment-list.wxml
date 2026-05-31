@@ -1,0 +1,19 @@
+
+<view class="page">
+  <scroll-view class="tabs" scroll-x show-scrollbar="{{false}}">
+    <view class="tab {{currentTab===item.key?'on':''}}" wx:for="{{tabs}}" wx:key="key" bindtap="onTab" data-key="{{item.key}}">{{item.label}}</view>
+  </scroll-view>
+  <view class="list">
+    <view class="card" wx:for="{{appointments}}" wx:key="id">
+      <view class="hd"><text class="store" wx:if="{{item.store}}">{{item.store.name}}</text><text class="badge s-{{item.status}}">{{statusMap[item.status]}}</text></view>
+      <text class="date">📅 {{item.appointDate}} {{item.appointTime}}</text>
+      <text class="film" wx:if="{{item.film}}">🎨 {{item.film.name}}</text>
+      <text class="car" wx:if="{{item.carBrand}}">🚗 {{item.carBrand}} {{item.carModel}}</text>
+      <text class="ct">📞 {{item.contactName}} {{item.contactPhone}}</text>
+      <view class="act" wx:if="{{item.status==='pending'}}"><button class="btn-cancel" bindtap="onCancel" data-id="{{item.id}}">取消预约</button></view>
+    </view>
+  </view>
+  <view class="load-more" wx:if="{{loading}}">加载中...</view>
+  <view class="empty-state" wx:elif="{{!appointments.length && !loading}}"><text>暂无预约</text></view>
+  <view class="load-more" wx:elif="{{noMore}}">— 没有更多了 —</view>
+</view>

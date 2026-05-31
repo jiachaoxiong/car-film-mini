@@ -1,0 +1,20 @@
+<view class="page" wx:if="{{store}}">
+  <image class="hero" src="{{store.coverImage}}" mode="aspectFill"/>
+  <view class="info">
+    <text class="name">{{store.name}}</text>
+    <view class="row"><text>📍</text><text class="v">{{store.address}}</text></view>
+    <view class="row" wx:if="{{store.phone}}"><text>📞</text><text class="v">{{store.phone}}</text></view>
+    <view class="row" wx:if="{{store.businessHours}}"><text>🕐</text><text class="v">{{store.businessHours}}</text></view>
+    <text class="desc" wx:if="{{store.description}}">{{store.description}}</text>
+  </view>
+  <view class="section" wx:if="{{store.recentCases && store.recentCases.length}}">
+    <text class="st">近期案例</text>
+    <scroll-view scroll-x class="sc" show-scrollbar="{{false}}">
+      <view class="ci" wx:for="{{store.recentCases}}" wx:key="id" bindtap="onCase" data-id="{{item.id}}">
+        <image class="cim" src="{{item.coverImage}}" mode="aspectFill"/>
+        <text class="cn">{{item.title}}</text>
+      </view>
+    </scroll-view>
+  </view>
+  <view class="btm"><button class="btn-primary" bindtap="onAppt">预约到店</button></view>
+</view>

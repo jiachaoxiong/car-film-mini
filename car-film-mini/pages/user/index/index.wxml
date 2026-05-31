@@ -1,0 +1,30 @@
+<view class="page">
+  <view class="header">
+    <block wx:if="{{isLogin}}">
+      <image class="avatar" src="{{userInfo.avatarUrl || '/static/images/icons/default-avatar.png'}}" mode="aspectFill"/>
+      <text class="nickname">{{userInfo.nickname || '用户'}}</text>
+      <text class="status">已登录</text>
+    </block>
+    <block wx:else>
+      <view class="avatar-ph"><text>👤</text></view>
+      <button class="login-btn" bindtap="onLogin">微信授权登录</button>
+    </block>
+  </view>
+
+  <view class="stats" wx:if="{{isLogin}}">
+    <view class="stat" bindtap="onNavOrders"><text class="stat-num">{{orderCount}}</text><text class="stat-lbl">我的订单</text></view>
+    <view class="stat-div"></view>
+    <view class="stat" bindtap="onNavAppts"><text class="stat-num">{{appointmentCount}}</text><text class="stat-lbl">我的预约</text></view>
+  </view>
+
+  <view class="menu">
+    <view class="menu-item" bindtap="onNavOrders"><text>📋 我的订单</text><text class="arr">›</text></view>
+    <view class="menu-item" bindtap="onNavAppts"><text>📅 我的预约</text><text class="arr">›</text></view>
+    <view class="menu-item" bindtap="onNavPreview"><text>🎨 换色预览</text><text class="arr">›</text></view>
+    <view class="menu-item" bindtap="onNavAbout"><text>ℹ️ 关于我们</text><text class="arr">›</text></view>
+  </view>
+
+  <view class="logout-wrap" wx:if="{{isLogin}}">
+    <button class="logout-btn" bindtap="onLogout">退出登录</button>
+  </view>
+</view>

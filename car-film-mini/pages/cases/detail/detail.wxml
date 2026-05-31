@@ -1,0 +1,23 @@
+<view class="page" wx:if="{{case}}">
+  <swiper class="swiper" indicator-dots indicator-color="rgba(255,255,255,0.3)" indicator-active-color="#e63946">
+    <swiper-item wx:for="{{images}}" wx:key="*this">
+      <image class="swiper-img" src="{{item}}" mode="aspectFill"/>
+    </swiper-item>
+  </swiper>
+  <view class="info">
+    <text class="title">{{case.title}}</text>
+    <text class="car">{{case.carBrand}} {{case.carModel}}</text>
+    <view class="row">
+      <view class="cell"><text class="lbl">使用产品</text><text class="val">{{case.film.name}}</text></view>
+      <view class="cell"><text class="lbl">施工门店</text><text class="val">{{case.store.name}}</text></view>
+    </view>
+    <view class="row">
+      <view class="cell"><text class="lbl">花费</text><text class="val price">¥{{case.cost}}</text></view>
+      <view class="cell"><text class="lbl">施工天数</text><text class="val">{{case.durationDays}}天</text></view>
+    </view>
+    <text class="desc">{{case.description}}</text>
+    <view class="tags" wx:if="{{case.tags}}">
+      <text class="tag" wx:for="{{case.tags.split(',')}}" wx:key="*this" wx:for-item="t">{{t}}</text>
+    </view>
+  </view>
+</view>

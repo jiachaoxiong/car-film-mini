@@ -1,0 +1,63 @@
+<view class="page" wx:if="{{film}}">
+  <!-- Hero Image -->
+  <image class="hero" src="{{film.imageUrl || film.swatchUrl}}" mode="aspectFill"/>
+
+  <view class="info">
+    <view class="name-row">
+      <text class="name">{{film.name}}</text>
+      <text class="brand">{{film.brand}}</text>
+    </view>
+
+    <view class="chips">
+      <text class="chip chip-accent" wx:if="{{film.isHot}}">HOT</text>
+      <text class="chip chip-new" wx:if="{{film.isNew}}">NEW</text>
+      <text class="chip">{{film.category.name}}</text>
+      <text class="chip">{{film.texture}}</text>
+    </view>
+
+    <view class="color-row" wx:if="{{film.colorHex && film.colorHex !== '#00ffff'}}">
+      <view class="color-dot" style="background:{{film.colorHex}};"></view>
+      <text class="color-hex">{{film.colorHex}}</text>
+    </view>
+
+    <text class="desc">{{film.description}}</text>
+
+    <view class="price-row">
+      <view><text class="price">¥{{film.price}}</text><text class="unit">/{{film.unit||'米'}}</text></view>
+      <text class="stock" wx:if="{{film.stock>0}}">库存 {{film.stock}}{{film.unit||'米'}}</text>
+      <text class="stock out" wx:else>暂时缺货</text>
+    </view>
+  </view>
+
+  <!-- Related Cases -->
+  <view class="section" wx:if="{{film.relatedCases.length}}">
+    <text class="sec-title">相关案例</text>
+    <scroll-view scroll-x class="case-scroll" show-scrollbar="{{false}}">
+      <view class="case-item" wx:for="{{film.relatedCases}}" wx:key="id" bindtap="onCase" data-id="{{item.id}}">
+        <image class="case-img" src="{{item.coverImage}}" mode="aspectFill"/>
+        <text class="case-name">{{item.title}}</text>
+      </view>
+    </scroll-view>
+  </view>
+
+  <!-- Related Films -->
+  <view class="section" wx:if="{{film.relatedFilms.length}}">
+    <text class="sec-title">相关推荐</text>
+    <scroll-view scroll-x class="rel-scroll" show-scrollbar="{{false}}">
+      <view class="rel-item" wx:for="{{film.relatedFilms}}" wx:key="id" bindtap="onRelated" data-id="{{item.id}}">
+        <image class="rel-img" src="{{item.swatchUrl}}" mode="aspectFill"/>
+        <text class="rel-name">{{item.name}}</text>
+        <text class="rel-price">¥{{item.price}}</text>
+      </view>
+    </scroll-view>
+  </view>
+
+  <!-- Bottom Bar -->
+  <view class="bottom-bar safe-bottom">
+    <button class="btn-outline" bindtap="onPreview">换色预览</button>
+    <button class="btn-outline" bindtap="onAppt">预约看膜</button>
+    <button class="btn-primary" bindtap="onOrder">立即下单</button>
+  </view>
+
+  <view style="height:120rpx;"></view>
+</view>

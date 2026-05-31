@@ -1,0 +1,41 @@
+<view class="page">
+  <view class="search-box">
+    <input class="search-input" placeholder="搜索颜色、品牌..." value="{{keyword}}" bindconfirm="onSearch" bindinput="onKw"/>
+    <text class="search-act" bindtap="onSearch">搜索</text>
+  </view>
+
+  <scroll-view class="filter-row" scroll-x show-scrollbar="{{false}}">
+    <view class="chip {{currentCategoryId===0?'on':''}}" bindtap="onCatFilter" data-id="0">全部</view>
+    <view class="chip {{currentCategoryId===item.id?'on':''}}" wx:for="{{categories}}" wx:key="id" bindtap="onCatFilter" data-id="{{item.id}}">{{item.name}}</view>
+  </scroll-view>
+
+  <view class="filter-row filter-sm">
+    <view class="chip {{!currentTexture?'on':''}}" bindtap="onTexFilter" data-texture="">全部质感</view>
+    <view class="chip {{currentTexture===item.key?'on':''}}" wx:for="{{textures}}" wx:key="key" bindtap="onTexFilter" data-texture="{{item.key}}">{{item.name}}</view>
+  </view>
+
+  <view class="sort-bar">
+    <text class="{{sort===''?'on':''}}" bindtap="onSort" data-sort="">综合</text>
+    <text class="{{sort==='price_asc'?'on':''}}" bindtap="onSort" data-sort="price_asc">价格↑</text>
+    <text class="{{sort==='price_desc'?'on':''}}" bindtap="onSort" data-sort="price_desc">价格↓</text>
+    <text class="{{isNew?'on':''}}" bindtap="onToggleNew">新品</text>
+    <text class="{{isHot?'on':''}}" bindtap="onToggleHot">热门</text>
+  </view>
+
+  <!-- Film Grid -->
+  <view class="grid">
+    <view class="g-item" wx:for="{{films}}" wx:key="id" bindtap="onTap" data-id="{{item.id}}">
+      <image class="g-img" src="{{item.swatchUrl || item.imageUrl}}" mode="aspectFill"/>
+      <view class="g-color" style="background:{{item.colorHex}}"></view>
+      <text class="g-name">{{item.name}}</text>
+      <view class="g-row">
+        <text class="g-brand">{{item.brand}}</text>
+        <text class="g-price">¥{{item.price}}</text>
+      </view>
+    </view>
+  </view>
+
+  <view class="load-more" wx:if="{{loading}}">加载中...</view>
+  <view class="empty-state" wx:elif="{{!films.length && !loading}}"><text>暂无改色膜</text></view>
+  <view class="load-more" wx:elif="{{noMore}}">— 没有更多了 —</view>
+</view>

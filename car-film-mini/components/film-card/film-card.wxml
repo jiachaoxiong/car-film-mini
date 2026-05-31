@@ -1,0 +1,12 @@
+
+<view class="film-card" bindtap="onTap">
+  <image class="img" src="{{item.swatchUrl || item.imageUrl}}" mode="aspectFill"/>
+  <view class="color-bar" style="background:{{item.colorHex}}"></view>
+  <view class="body">
+    <text class="name">{{item.name}}</text>
+    <view class="row">
+      <text class="brand">{{item.brand}}</text>
+      <text class="price">¥{{item.price}}</text>
+    </view>
+  </view>
+</view>

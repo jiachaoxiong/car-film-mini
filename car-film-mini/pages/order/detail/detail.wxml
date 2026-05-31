@@ -1,0 +1,17 @@
+
+<view class="page" wx:if="{{order}}">
+  <view class="scard">
+    <text class="sbadge s-{{order.status}}">{{statusText}}</text>
+    <text class="ono">单号: {{order.orderNo}}</text>
+  </view>
+  <view class="info">
+    <text class="lbl">车辆信息</text>
+    <text class="val">{{order.carBrand}} {{order.carModel}}</text>
+    <text class="lbl mt">联系人</text>
+    <text class="val">{{order.contactName}} {{order.contactPhone}}</text>
+    <text class="lbl mt" wx:if="{{order.store}}">施工门店</text>
+    <text class="val" wx:if="{{order.store}}">{{order.store.name}}</text>
+  </view>
+  <view class="total"><text class="tl">订单金额</text><text class="tp">¥{{order.totalAmount}}</text></view>
+  <view class="btm" wx:if="{{order.status==='pending'}}"><button class="btn-outline" bindtap="onCancel">取消订单</button></view>
+</view>

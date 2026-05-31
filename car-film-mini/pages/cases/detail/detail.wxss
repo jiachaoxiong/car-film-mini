@@ -1,0 +1,14 @@
+.page{background:#faf9f6;min-height:100vh;}
+.swiper{height:560rpx;}
+.swiper-img{width:100%;height:100%;background:#f0ede6;}
+.info{padding:30rpx;background:#fff;margin:-20rpx 0 0;border-radius:24rpx 24rpx 0 0;}
+.title{font-size:38rpx;font-weight:700;color:#1a1a1a;display:block;}
+.car{font-size:26rpx;color:#888;margin-top:8rpx;display:block;}
+.row{display:flex;margin-top:24rpx;gap:20rpx;}
+.cell{flex:1;background:#faf8f3;border-radius:12rpx;padding:20rpx;}
+.lbl{font-size:22rpx;color:#bbb;display:block;}
+.val{font-size:28rpx;color:#1a1a1a;display:block;margin-top:8rpx;font-weight:600;}
+.val.price{color:#b8860b;}
+.desc{font-size:26rpx;color:#888;line-height:1.7;margin-top:24rpx;}
+.tags{margin-top:20rpx;}
+.tag{display:inline-block;padding:6rpx 16rpx;border-radius:4rpx;font-size:22rpx;background:#f5f2eb;color:#8b7355;margin-right:10rpx;}

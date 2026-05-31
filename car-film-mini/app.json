@@ -1,0 +1,58 @@
+{
+  "pages": [
+    "pages/index/index",
+    "pages/cases/list/list",
+    "pages/stores/list/list",
+    "pages/user/index/index",
+    "pages/films/list/list",
+    "pages/films/detail/detail",
+    "pages/cases/detail/detail",
+    "pages/stores/detail/detail",
+    "pages/preview/index/index",
+    "pages/order/create/create",
+    "pages/order/detail/detail",
+    "pages/user/order-list/order-list",
+    "pages/user/appointment-list/appointment-list"
+  ],
+  "window": {
+    "backgroundTextStyle": "light",
+    "navigationBarBackgroundColor": "#1c1c1e",
+    "navigationBarTitleText": "CAR FILM",
+    "navigationBarTextStyle": "white",
+    "backgroundColor": "#000000"
+  },
+  "tabBar": {
+    "color": "#999999",
+    "selectedColor": "#b8860b",
+    "backgroundColor": "#ffffff",
+    "borderStyle": "white",
+    "list": [
+      {
+        "pagePath": "pages/index/index",
+        "text": "首页",
+        "iconPath": "static/images/tab/home.png",
+        "selectedIconPath": "static/images/tab/home-active.png"
+      },
+      {
+        "pagePath": "pages/cases/list/list",
+        "text": "案例",
+        "iconPath": "static/images/tab/case.png",
+        "selectedIconPath": "static/images/tab/case-active.png"
+      },
+      {
+        "pagePath": "pages/stores/list/list",
+        "text": "门店",
+        "iconPath": "static/images/tab/store.png",
+        "selectedIconPath": "static/images/tab/store-active.png"
+      },
+      {
+        "pagePath": "pages/user/index/index",
+        "text": "我的",
+        "iconPath": "static/images/tab/user.png",
+        "selectedIconPath": "static/images/tab/user-active.png"
+      }
+    ]
+  },
+  "sitemapLocation": "sitemap.json",
+  "style": "v2"
+}

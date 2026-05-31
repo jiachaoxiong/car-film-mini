@@ -1,0 +1,23 @@
+.page{background:#faf9f6;min-height:100vh;padding-bottom:40rpx;}
+.tabs{white-space:nowrap;padding:20rpx;background:#faf9f6;}
+.tab{display:inline-block;padding:14rpx 36rpx;font-size:26rpx;color:#888;border-radius:30rpx;margin-right:12rpx;background:#fff;}
+.tab.on{background:linear-gradient(135deg,#c9a96e,#b8944e);color:#fff;}
+.list{padding:0 20rpx;}
+.card{background:#fff;border-radius:16rpx;padding:24rpx;margin-bottom:16rpx;box-shadow:0 2rpx 12rpx rgba(0,0,0,0.04);}
+.hd{display:flex;justify-content:space-between;margin-bottom:12rpx;}
+.no{font-size:24rpx;color:#bbb;}
+.badge{font-size:22rpx;padding:4rpx 14rpx;border-radius:6rpx;}
+.s-pending{background:#fdf6e8;color:#b8860b;}
+.s-processing{background:#e8f0fe;color:#4a90d9;}
+.s-completed{background:#e8f5e9;color:#6b9b37;}
+.s-cancelled{background:#f5f5f5;color:#ccc;}
+.s-confirmed{background:#e8f0fe;color:#4a90d9;}
+.car{display:block;font-size:30rpx;color:#1a1a1a;font-weight:600;margin-bottom:6rpx;}
+.contact{display:block;font-size:24rpx;color:#888;margin-bottom:16rpx;}
+.ft{display:flex;justify-content:space-between;align-items:center;padding-top:16rpx;border-top:1rpx solid #f5f2eb;}
+.price{font-size:34rpx;color:#b8860b;font-weight:700;}
+.time{font-size:20rpx;color:#ccc;}
+.store{font-size:30rpx;color:#1a1a1a;font-weight:600;}
+.date,.film,.ct{display:block;font-size:26rpx;color:#888;margin-bottom:6rpx;}
+.act{display:flex;justify-content:flex-end;margin-top:16rpx;}
+.btn-cancel{padding:10rpx 32rpx;font-size:24rpx;background:#fff;color:#8b6914;border:1rpx solid #f0e8d0;border-radius:30rpx;}

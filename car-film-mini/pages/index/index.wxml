@@ -1,0 +1,69 @@
+<view class="page">
+  <!-- Hero Banner -->
+  <swiper class="hero" indicator-dots indicator-color="rgba(255,255,255,0.2)" indicator-active-color="#e63946" autoplay circular interval="5000" wx:if="{{banners.length}}">
+    <swiper-item wx:for="{{banners}}" wx:key="id" bindtap="onBannerTap" data-item="{{item}}">
+      <image class="hero-img" src="{{item.imageUrl}}" mode="aspectFill"/>
+      <view class="hero-overlay">
+        <text class="hero-tag">PREMIUM</text>
+        <text class="hero-title">{{item.title}}</text>
+      </view>
+    </swiper-item>
+  </swiper>
+
+  <!-- Search -->
+  <view class="search-box" bindtap="onSearchTap">
+    <text class="search-icon">🔍</text>
+    <text class="search-hint">搜索改色膜颜色、品牌...</text>
+  </view>
+
+  <!-- Categories -->
+  <view class="section">
+    <view class="section-hd">
+      <text class="section-title">颜色分类</text>
+    </view>
+    <scroll-view class="cat-scroll" scroll-x show-scrollbar="{{false}}">
+      <view class="cat-item {{currentCat===item.id?'active':''}}" wx:for="{{categories}}" wx:key="id" bindtap="onCategoryTap" data-id="{{item.id}}" data-name="{{item.name}}">
+        <view class="cat-thumb">
+          <image class="cat-img" src="{{item.icon}}" mode="aspectFill"/>
+        </view>
+        <text class="cat-name">{{item.name}}</text>
+        <text class="cat-count">{{item.filmCount}}款</text>
+      </view>
+    </scroll-view>
+  </view>
+
+  <!-- Hot Films -->
+  <view class="section">
+    <view class="section-hd">
+      <text class="section-title">热门推荐</text>
+      <text class="section-more" bindtap="onFilmMore">查看全部 ›</text>
+    </view>
+    <scroll-view class="film-scroll" scroll-x show-scrollbar="{{false}}">
+      <view class="film-item" wx:for="{{hotFilms}}" wx:key="id" bindtap="onFilmTap" data-id="{{item.id}}">
+        <image class="film-img" src="{{item.swatchUrl || item.imageUrl}}" mode="aspectFill"/>
+        <view class="film-color-line" style="background:{{item.colorHex}};"></view>
+        <text class="film-name">{{item.name}}</text>
+        <view class="film-price"><text class="price">¥{{item.price}}</text><text class="unit">/米</text></view>
+      </view>
+    </scroll-view>
+  </view>
+
+  <!-- Featured Cases -->
+  <view class="section">
+    <view class="section-hd">
+      <text class="section-title">精选案例</text>
+      <text class="section-more" bindtap="onCaseTab">更多 ›</text>
+    </view>
+    <view class="case-grid">
+      <view class="case-card" wx:for="{{featuredCases}}" wx:key="id" bindtap="onCaseTap" data-id="{{item.id}}">
+        <image class="case-img" src="{{item.coverImage}}" mode="aspectFill"/>
+        <view class="case-meta">
+          <text class="case-title">{{item.title}}</text>
+          <text class="case-car">{{item.carBrand}} {{item.carModel}}</text>
+        </view>
+      </view>
+    </view>
+  </view>
+
+  <view style="height:120rpx;"></view>
+</view>

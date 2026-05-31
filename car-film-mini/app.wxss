@@ -1,0 +1,52 @@
+/* Premium Luxury Design System */
+page {
+  font-family: -apple-system, 'PingFang SC', 'Helvetica Neue', sans-serif;
+  font-size: 28rpx;
+  color: #1a1a1a;
+  background: #faf9f6;
+  box-sizing: border-box;
+}
+
+.card {
+  background: #fff;
+  border-radius: 16rpx;
+  overflow: hidden;
+  margin-bottom: 20rpx;
+  box-shadow: 0 2rpx 16rpx rgba(0,0,0,0.04);
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, #c9a96e, #b8944e);
+  color: #fff;
+  border: none;
+  border-radius: 50rpx;
+  padding: 24rpx 48rpx;
+  font-size: 30rpx;
+  font-weight: 500;
+  letter-spacing: 2rpx;
+}
+
+.btn-outline {
+  background: #fff;
+  color: #8b6914;
+  border: 1rpx solid #d4c5a0;
+  border-radius: 50rpx;
+  padding: 22rpx 46rpx;
+  font-size: 28rpx;
+}
+
+.tag { display: inline-block; padding: 6rpx 16rpx; border-radius: 6rpx; font-size: 22rpx; }
+.tag-hot { background: #fdf6e8; color: #b8860b; }
+.tag-new { background: #e8f0fe; color: #1a73e8; }
+
+.price { color: #b8860b; font-weight: 700; font-size: 36rpx; }
+.price-unit { font-size: 22rpx; color: #999; margin-left: 4rpx; }
+
+.safe-bottom { padding-bottom: env(safe-area-inset-bottom); }
+.empty-state { display: flex; justify-content: center; padding: 100rpx; color: #bbb; }
+.load-more { text-align: center; padding: 30rpx; color: #bbb; font-size: 24rpx; }
+
+.search-bar { display: flex; align-items: center; background: #fff; border-radius: 50rpx;
+  padding: 16rpx 28rpx; margin: 20rpx; box-shadow: 0 2rpx 12rpx rgba(0,0,0,0.04); }
+.search-bar input { flex: 1; color: #1a1a1a; font-size: 28rpx; background: none; }
+.search-placeholder { color: #ccc; }

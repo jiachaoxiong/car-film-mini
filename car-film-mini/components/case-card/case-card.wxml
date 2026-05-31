@@ -1,0 +1,9 @@
+
+<view class="case-card" bindtap="onTap">
+  <image class="img" src="{{item.coverImage}}" mode="aspectFill"/>
+  <view class="overlay">
+    <text class="title">{{item.title}}</text>
+    <text class="car">{{item.carBrand}} {{item.carModel}}</text>
+    <text class="price" wx:if="{{item.cost}}">¥{{item.cost}}</text>
+  </view>
+</view>

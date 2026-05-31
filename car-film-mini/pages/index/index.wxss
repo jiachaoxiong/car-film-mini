@@ -1,0 +1,34 @@
+.page{background:#faf9f6;min-height:100vh;}
+.hero{height:480rpx;}
+.hero-img{width:100%;height:100%;}
+.hero-overlay{position:absolute;bottom:60rpx;left:40rpx;}
+.hero-tag{color:#c9a96e;font-size:20rpx;font-weight:600;letter-spacing:4rpx;background:rgba(0,0,0,0.5);padding:6rpx 14rpx;border-radius:4rpx;}
+.hero-title{display:block;color:#fff;font-size:38rpx;font-weight:600;margin-top:12rpx;text-shadow:0 2rpx 16rpx rgba(0,0,0,0.4);}
+.search-box{display:flex;align-items:center;margin:-32rpx 30rpx 30rpx;background:#fff;border-radius:60rpx;padding:22rpx 32rpx;position:relative;z-index:2;box-shadow:0 4rpx 24rpx rgba(0,0,0,0.06);}
+.search-icon{font-size:32rpx;margin-right:16rpx;}
+.search-hint{color:#bbb;font-size:28rpx;}
+.section{margin:0 0 40rpx;}
+.section-hd{display:flex;justify-content:space-between;align-items:center;padding:0 30rpx 20rpx;}
+.section-title{font-size:34rpx;font-weight:700;color:#1a1a1a;letter-spacing:1rpx;}
+.section-more{font-size:26rpx;color:#b8860b;}
+.cat-scroll{white-space:nowrap;padding:0 24rpx;}
+.cat-item{display:inline-flex;flex-direction:column;align-items:center;margin-right:20rpx;width:140rpx;padding:20rpx 0;}
+.cat-thumb{width:100rpx;height:100rpx;border-radius:24rpx;overflow:hidden;background:#f0ede6;margin-bottom:12rpx;}
+.cat-img{width:100%;height:100%;}
+.cat-name{font-size:24rpx;color:#666;font-weight:500;}
+.cat-count{font-size:20rpx;color:#ccc;margin-top:4rpx;}
+.cat-item.active .cat-thumb{border:2rpx solid #c9a96e;box-shadow:0 0 20rpx rgba(201,169,110,0.2);}
+.film-scroll{white-space:nowrap;padding:0 24rpx;}
+.film-item{display:inline-block;width:240rpx;margin-right:20rpx;}
+.film-img{width:240rpx;height:180rpx;border-radius:16rpx;background:#f0ede6;}
+.film-color-line{width:100%;height:4rpx;border-radius:2rpx;margin-top:12rpx;}
+.film-name{display:block;font-size:26rpx;color:#1a1a1a;margin-top:10rpx;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
+.film-price{display:flex;align-items:baseline;margin-top:4rpx;}
+.film-price .price{font-size:30rpx;}
+.film-price .unit{font-size:20rpx;color:#bbb;margin-left:4rpx;}
+.case-grid{padding:0 24rpx;}
+.case-card{margin-bottom:16rpx;border-radius:16rpx;overflow:hidden;position:relative;}
+.case-img{width:100%;height:360rpx;background:#f0ede6;}
+.case-meta{position:absolute;bottom:0;left:0;right:0;padding:40rpx 30rpx 24rpx;background:linear-gradient(transparent,rgba(0,0,0,0.85));}
+.case-title{color:#fff;font-size:32rpx;font-weight:600;display:block;}
+.case-car{color:rgba(255,255,255,0.7);font-size:24rpx;margin-top:6rpx;display:block;}

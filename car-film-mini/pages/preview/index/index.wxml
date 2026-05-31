@@ -1,0 +1,19 @@
+
+<view class="page">
+  <view class="canvas-wrap">
+    <canvas canvas-id="previewCanvas" class="canvas" wx:if="{{!previewImg}}"></canvas>
+    <image class="preview" src="{{previewImg}}" mode="aspectFit" wx:if="{{previewImg}}"/>
+  </view>
+  <view class="actions">
+    <button class="btn-outline" bindtap="onUpload">📷 上传汽车照片</button>
+    <view class="color-row"><text class="cl">选择颜色</text></view>
+    <scroll-view scroll-x class="color-scroll" show-scrollbar="{{false}}">
+      <view class="color-item {{selectedColor===item.colorHex?'active':''}}" wx:for="{{hotFilms}}" wx:key="id" bindtap="onColor" data-hex="{{item.colorHex}}">
+        <view class="cd" style="background:{{item.colorHex}}"></view>
+        <text class="cn">{{item.name}}</text>
+      </view>
+    </scroll-view>
+    <button class="btn-primary" bindtap="onDraw" wx:if="{{carImg}}">生成预览图</button>
+    <button class="btn-outline" bindtap="onOrder" wx:if="{{previewImg}}">去下单</button>
+  </view>
+</view>

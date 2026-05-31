@@ -1,0 +1,7 @@
+{
+  "navigationBarTitleText": "汽车改色膜",
+  "usingComponents": {
+    "film-card": "/components/film-card/film-card",
+    "case-card": "/components/case-card/case-card"
+  }
+}

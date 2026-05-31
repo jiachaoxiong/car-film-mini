@@ -1,0 +1,6 @@
+{
+  "navigationBarTitleText": "改色案例",
+  "usingComponents": {
+    "case-card": "/components/case-card/case-card"
+  }
+}

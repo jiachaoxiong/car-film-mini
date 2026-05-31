@@ -1,0 +1,6 @@
+{
+  "navigationBarTitleText": "改色膜",
+  "usingComponents": {
+    "film-card": "/components/film-card/film-card"
+  }
+}

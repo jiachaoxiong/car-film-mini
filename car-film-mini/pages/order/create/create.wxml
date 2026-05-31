@@ -1,0 +1,16 @@
+
+<view class="page">
+  <view class="section"><text class="st">车辆信息</text>
+    <input class="inp" placeholder="品牌 (如: 宝马)" value="{{carBrand}}" bindinput="onF" data-f="carBrand"/>
+    <input class="inp" placeholder="车型 (如: 325Li)" value="{{carModel}}" bindinput="onF" data-f="carModel"/>
+    <input class="inp" placeholder="车牌号" value="{{carPlate}}" bindinput="onF" data-f="carPlate"/>
+  </view>
+  <view class="section"><text class="st">联系人</text>
+    <input class="inp" placeholder="姓名" value="{{contactName}}" bindinput="onF" data-f="contactName"/>
+    <input class="inp" placeholder="电话" value="{{contactPhone}}" bindinput="onF" data-f="contactPhone" type="number"/>
+  </view>
+  <view class="section"><text class="st">备注</text>
+    <textarea class="inp ta" placeholder="备注信息..." value="{{remark}}" bindinput="onF" data-f="remark"/>
+  </view>
+  <view class="btm"><button class="btn-primary" bindtap="onSubmit">{{isAppt?'提交预约':'提交订单'}}</button></view>
+</view>

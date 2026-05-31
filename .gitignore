@@ -1,0 +1,32 @@
+# Maven
+car-film-server/target/
+
+# Node
+node_modules/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Uploads
+car-film-server/uploads/
+
+# Logs
+*.log
+startup*.log
+
+# Temp scripts
+generate_images.js
+batch_rewrite.js
+batch_rewrite2.js
+fix_light_theme.js
+premium_theme.js
+test_all_apis.js
+
+# WeChat
+car-film-mini/.miniprogram/
